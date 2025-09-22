@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.611), rgba(0,0,0,.3)), url(images/image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    /* background: linear-gradient(rgba(0, 0, 0, 0.611), rgba(0, 0, 0, .3)) , url('images/image.jpg'); */
+}
+
+
+.container {
+    text-align: center;
+}
+.text-head{
+    font-size: 7rem;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+
+}
+
+
+.time{
+    font-size: 8rem;
+    
+}
+
+.date{
+    font-size: 4rem;
+    margin-top: 10px;
+    font-weight: 250;
+}

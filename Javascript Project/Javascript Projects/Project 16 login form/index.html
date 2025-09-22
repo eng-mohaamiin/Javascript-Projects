@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <h2>Amiin Designer</h2>
+        </div>
+        <button class="btn1">Sign Up</button>
+    </div>
+
+    <!-- end header  -->
+
+
+       <!-- sign up Model  -->
+       <div id="signup" class="showHide ">
+        <form action="">
+           <h1>Sign Up</h1>
+           <p>Create an Account To Watch Movies</p>
+           <div>
+               <input type="text" placeholder="Enter Your Username" required>
+           </div>
+           <div>
+               <input type="email" placeholder="Enter Your Email" required>
+           </div>
+           <div>
+               <input type="password" placeholder="Enter Your Password" required>
+           </div>
+           <div>
+               <input type="password" placeholder="Confirm Your Password" required>
+           </div>
+           <button id="submit">Sign Up</button>
+           <p>Already have an account? <a href="#" id="login">login in</a></p>
+           <img id="icon" src="images/icon.svg" alt="close icon">
+       </form>
+    </div>
+
+    <!-- sign in Model  -->
+    <div id="signin" class="showHide">
+        <form action="">
+           <h1>Login</h1>
+           <p>Login with Your Credentials</p>
+           <div>
+               <input type="email" placeholder="Enter Your Email" required>
+           </div>
+           <div>
+               <input type="password" placeholder="Enter Your Password" required>
+           </div>
+           <button id="submit">login</button>
+           <p>Don`t have an account? <a href="#" id="signup-btn">Signup</a></p>
+           <img id="icon-login" src="images/icon.svg"" alt="close icon">
+       </form>
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>

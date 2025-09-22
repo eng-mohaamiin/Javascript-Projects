@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(images/header-image.png);
+    font-family: sans-serif;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+h2{
+    color: white;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+
+.btn1{
+    border: 0;
+    outline: 0;
+    background-color: #db0001;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100px;
+    height: 45px;
+    margin-right: 30px;
+    margin-top: 30px;
+}
+
+
+/* end header  */
+
+
+
+/* after javascript style */
+#signup {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(255, 255, 255, 0.4);
+  }
+  
+  /* js manupulation  */
+  #signup.showHide {
+    display: none;
+  }
+  
+  /* close icon  */
+  #signup form #icon {
+    width: 25px;
+    font-size: 44px;
+    position: absolute;
+    right: 35px;
+    top: 30px;
+    cursor: pointer;
+  }
+  
+  #signup form {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 100px;
+    background-color: #fff;
+    color: black;
+    width: 400px;
+    height: 550px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 30px;
+  }
+  
+  #signup form h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+  }
+  
+  #signup form p {
+    margin-bottom: 20px;
+  }
+  
+  #signup input {
+    padding: 16px 14px;
+    margin-bottom: 15px;
+    border: 1.5px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+  }
+  
+  #signup button {
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+    background-color: #db0001;
+    padding: 10px 20px;
+    margin: 15px 0px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* signin  */
+  #signin {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(255, 255, 255, 0.4);
+  }
+  
+  /* js manupulation  */
+  #signin.showHide {
+    display: none;
+  }
+  
+  /* close icon  */
+  #signin form #icon-login {
+    width: 25px;
+    font-size: 44px;
+    position: absolute;
+    right: 35px;
+    top: 30px;
+    cursor: pointer;
+  }
+  
+  #signin form {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 100px;
+    background-color: #fff;
+    color: black;
+    width: 400px;
+    height: 450px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 50px 30px;
+  }
+  
+  #signin form h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+  }
+  
+  #signin form p {
+    margin-bottom: 20px;
+  }
+  
+  #signin input {
+    padding: 16px 14px;
+    margin-bottom: 15px;
+    border: 1.5px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+  }
+  
+  #signin button {
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    color: white;
+    background-color: #db0001;
+    padding: 10px 20px;
+    margin: 15px 0px;
+    border: none;
+    cursor: pointer;
+  }
+  

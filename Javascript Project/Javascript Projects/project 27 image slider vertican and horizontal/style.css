@@ -1,0 +1,165 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+img {
+    width: 300px;
+    margin-bottom: 20px;  /* Adding space between images */
+}
+
+.contaienr {
+    /* position: fixed; */
+    /* background-color: navy; */
+    width: 500px;
+    height: 600px;  /* Set the height to control how much can be seen */
+    overflow-y: scroll;  /* Change to vertical scrolling */
+}
+/* how to remove scroll  */
+/* webkit mar walbo in wax la qariyo like cliping mask  */
+.contaienr::-webkit-scrollbar{
+    /* display: none */
+}
+
+/* Style the scrollbar */
+.contaienr::-webkit-scrollbar {
+    width: 12px;  
+}
+
+
+/* waa background qaadanaya scroll gadaashiisa  */
+.contaienr::-webkit-scrollbar-track {
+    background-color: navy; 
+}
+
+/* waa backgorund qaadanaayo scroll naftirkiisa  */
+.contaienr::-webkit-scrollbar-thumb {
+    background-color: #fd5353;  
+    border-radius: 10px;  
+}
+
+/* waa hoverka qaadanayo scroll naftirkiisa  */
+.contaienr::-webkit-scrollbar-thumb:hover {
+    background-color: lightblue;  
+}
+  
+
+
+
+.images {
+ /* Stack images vertically */
+    gap: 20px;  /* Add spacing between images */
+}
+
+
+/* end vertical scrollbar  */
+
+
+
+/* start horizontal scrollbar  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container-images-two{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-top: 300px;
+    
+}
+
+
+
+.container-images{
+    width: 1300px;
+    /* background-color: red; */
+    display: flex;
+    overflow-x: scroll;
+    gap: 20px;
+}
+
+.container-images div{
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    /* justify-content: center; */
+    flex: none;
+}
+
+.container-images::-webkit-scrollbar{
+    display:none;
+}
+
+
+
+
+/* arrows  */
+.arrows{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 100px;
+    margin-top: 30px;
+}
+
+.arrows .right{
+    background-color: white;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1), 0 1px 1px rgba(0, 0, 0, 0.15);
+    width: 45px;
+    height: 45px;
+    border-radius: 100px;
+    /* color: white; */
+    padding: 10px;
+}
+
+.arrows .right:hover{
+    background-color: rgb(19, 19, 235);
+    transition:0.70s;
+    color: white;
+    fill: white;
+}
+
+
+
+.arrows .left{
+    background-color: white;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1), 0 1px 1px rgba(0, 0, 0, 0.15);
+    /* width: 100px; */
+    /* height: 100px; */
+    /* border-radius: 50%; */
+    /* padding: 10px; */
+    width: 45px;
+    height: 45px;
+    border-radius: 100px;
+    /* color: white; */
+    padding: 10px;
+}
+
+
+.arrows .left:hover{
+    background-color: rgb(19, 19, 235);
+    transition:0.70s;
+    color: white;
+    fill: white;
+}
+
+
+
+
+

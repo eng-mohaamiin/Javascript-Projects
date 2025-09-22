@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f490f1;
+    background: linear-gradient(270deg, #f490f1 0%, #a08dce 100%);  
+    height: 100vh;
+    flex-direction: column;
+}
+
+ img{
+    position: absolute;
+    margin-top: 0px;
+    /* width: 410px; */
+    /* height: 500px; */
+    width: 360px;
+    height: 500px;
+    margin-left: 40px;
+    object-fit: fill;
+    border-radius: 5px;
+    border-radius: 5px 0px 0px 5px;  
+    
+
+}
+
+.container{
+    width: 410px;
+    height: 500px;
+    background:  #5f2a5e;
+    padding: 20px;
+    margin-left: 380px;
+    border-radius:5px;
+    border-radius: 0px 5px 5px 0px;  
+    
+}
+
+h1{
+    text-align: center;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    color: white;
+    padding-top: 70px;
+    line-height:40px ;
+    letter-spacing: 2px;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.inputs{
+    margin-bottom: 30px;
+}
+
+.inputs input{
+    display: block;
+    width: 80%;
+    margin: 10px;
+    margin-bottom: 20px;
+    padding: 12px 10px;
+    font-size: 16px;
+    margin-left: 40px;
+    border-radius: 5px;
+    outline: none;
+    
+}
+
+ 
+
+/* .buttons btn1{
+    padding: 12px 20px;
+    width: 30%;
+    background-color: #9a7bf2;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 40px;
+    transition: .5s all;
+    border-radius: 5px;
+    border: transparent;
+} */
+
+ 
+/* 
+.btn {
+    padding: 12px 10px;
+    width: 0%;
+    background-color: #9a7bf2;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 40px;
+    transition: .5s all;
+    border-radius: 5px;
+    border: transparent;
+    margin-top: 10px;
+}
+
+
+
+ */
+ 
+
+.buttons .btn1{
+    padding: 12px 0px;
+    width: 30%;
+    background-color: #9a7bf2;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 53px;
+    border-radius: 5px;
+    border: transparent;
+     
+}
+
+
+.buttons .btn2{
+    padding: 12px 20px;
+    width: 30%;
+    background-color: #fec045;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 40px;
+    border-radius: 5px;
+    border: transparent;
+}
+
+.buttons .btn1:hover{
+    background-color: #725ab5;
+    transition: 3s;
+}
+
+
+.buttons .btn2:hover{
+    background-color: #cf9e3b;
+    transition: 3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.result {
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+    margin: auto;
+    padding-top: 25px;
+    line-height: 25px;
+}

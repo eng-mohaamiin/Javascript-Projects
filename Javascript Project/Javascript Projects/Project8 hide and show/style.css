@@ -1,0 +1,16 @@
+p{
+    background-color: orange;
+    width: 300px;
+    height: 150px;
+    padding-top: 100px;
+    text-align: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+.hidde {
+    display: none;
+}
+

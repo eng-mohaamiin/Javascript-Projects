@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+ 
+
+h1{
+    text-align: center;
+    padding-top: 100px;
+    color: white;
+} 
+
+.section-one {
+    background: #f56b89;
+    text-align: center;
+    padding:  ;
+    color: white;
+}
+
+.section-one h1 {
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+/* Navigation Bar Styling */
+.section-one ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 50px;
+    font-size: 18px;
+}
+
+.section-one ul li {
+    padding: 15px 35px;
+    cursor: pointer;
+    color: white;
+    border-radius: 10px 10px 0px 0px;
+    transition: all 300ms ease-in-out;
+}
+
+ 
+
+.details h2{
+    margin-left: 460px;
+    margin-top: 30px;
+}
+
+.details p{
+    margin-left: 460px;
+    margin-top: 20px;
+    max-width: 600px;
+    width: 100%;
+    line-height: 27px;
+    color: rgb(112, 110, 110);
+}
+
+.details.show{
+    display: block;
+
+}
+
+.details{
+    display: none;
+}
+
+.list.active{
+    background-color: white; 
+    color: #f56b89;
+}
+
+
+
+

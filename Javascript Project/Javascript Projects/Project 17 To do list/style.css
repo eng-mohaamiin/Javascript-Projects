@@ -1,0 +1,338 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+body{
+    background: linear-gradient(135deg, #153677, #4e085f);
+    
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    padding: 10px;
+    
+
+}
+
+.todo-app{
+    width: 100%;
+    max-width: 540px;
+    background-color: white;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+
+
+.todo-app h2{
+    color: #002765;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.todo-app  h2 img{
+    width: 30px;
+    margin-left: 20px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    background: #edeef0;
+    margin-bottom: 25px;
+    padding-left: 20px;
+
+}
+
+
+input{
+    border: transparent;
+    outline: transparent;
+    background-color: transparent;
+    padding: 10px;
+    flex: 1;
+}
+
+button{
+    border: transparent;
+    outline: transparent;
+    padding: 16px 50px;
+    background-color: #ff5945;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    position: relative;
+    
+}
+
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+
+}
+
+
+ul li.checked{
+    color: #555;
+    text-decoration: line-through;
+}
+
+
+ul li.checked::before{
+    background-image: url(images/checked.png);
+
+}
+
+
+ul li span{
+    position: absolute;
+    right: 0px;
+    top: 5px;
+    font-size: 22px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+ 
+
+}
+
+ul li span:hover{
+    background-color: #edeef0;
+    border-radius: 50%;
+}
+
+
+
+
+
+/* large screen  */
+
+@media only screen and (max-width: 1440px) {
+    .todo-app{
+    max-width: 340px;
+    margin: 100px auto 20px;
+    padding: 40px 30px 50px;
+}
+ 
+input{
+    padding: 5px;
+    flex: 1;
+    
+}
+
+button{
+    padding: 12px 30px;
+   
+}
+
+.todo-app h2{
+    font-size: 17px;
+}
+
+.todo-app  h2 img{
+    width: 25px;
+}
+
+ ul li span{
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    line-height: 36px;
+ 
+
+} 
+ul li::before{
+    height: 24px;
+    width: 24px;
+}
+
+
+
+
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* laptop and bro tablet  */
+
+@media only screen and (max-width: 1024px){
+    .todo-app{
+    max-width: 320px;
+    margin: 100px auto 60px;
+    padding: 40px 30px 30px;
+}
+ 
+input{
+    padding: 5px;
+    flex: 1;
+}
+
+button{
+    padding:10px 20px;
+   
+}
+
+.todo-app  h2 img{
+    width: 22px;
+}
+ 
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* laptop and bro tablet  */
+
+@media only screen and (max-width: 600px){
+    .todo-app{
+    max-width: 290px;
+    margin: 100px auto 60px;
+    padding: 40px 24px 20px;
+}
+ 
+input{
+    padding: 5px;
+    flex: 1;
+    font-size: 12px;
+}
+
+button{
+    padding:8px 18px;
+    font-size: 13px;
+   
+}
+
+.todo-app  h2 img{
+    width: 22px;
+}
+
+ul li::before{
+    height: 22px;
+    width: 22px;
+}
+
+
+ 
+    
+    
+}
+
+
+
+
+
+
+
+/* laptop and bro tablet  */
+/* 
+@media only screen and (max-width: 400px){
+    .todo-app{
+    max-width: 20px;
+    margin: 100px auto 60px;
+    padding: 40px 24px 20px;
+}
+ 
+input{
+    padding: 5px;
+    flex: 1;
+    font-size: 12px;
+}
+
+button{
+    padding:8px 18px;
+    font-size: 13px;
+   
+}
+
+.todo-app  h2 img{
+    width: 22px;
+}
+
+ul li::before{
+    height: 22px;
+    width: 22px;
+}
+
+
+ 
+    
+    
+}
+
+ */
